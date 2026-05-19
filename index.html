@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Botãozinho</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <main class="app">
+        <section class="hero">
+            <h1>🍼 JS Botãozinho</h1>
+            <p>Aprenda JavaScript clicando em botõezinhos fofos e vendo o código nascer.</p>
+        </section>
+
+        <section class="painel">
+            <button onclick="inserirVariavel()">+ Variável</button>
+            <button onclick="inserirArray()">+ Array</button>
+            <button onclick="inserirObjeto()">+ Objeto</button>
+            <button onclick="inserirFuncao()">+ Função</button>
+            <button onclick="inserirClasse()">+ Classe</button>
+            <button onclick="inserirInstancia()">+ Instância</button>
+            <button onclick="inserirConsole()">+ Console.log</button>
+            <button onclick="limparCodigo()" class="limpar">Limpar</button>
+            <button onclick="inserirMap()">+ map()</button>
+            <button onclick="inserirFilter()">+ filter()</button>
+            <button onclick="inserirFind()">+ find()</button>
+            <button onclick="inserirReduce()">+ reduce()</button>
+            <button onclick="inserirEvery()">+ every()</button>
+
+        </section>
+
+        <section class="editor">
+            <h2>✨ Código gerado</h2>
+            <pre id="codigo"></pre>
+        </section>
+
+        <section class="explicacao">
+            <h2>🧠 O que aconteceu?</h2>
+            <p id="mensagem">Clique em um botão para começar.</p>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
