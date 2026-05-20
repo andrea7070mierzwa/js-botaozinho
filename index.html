@@ -1,49 +1,61 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>JS Botãozinho</title>
-    <link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS Botãozinho 2.0</title>
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-
 <body>
-    <main class="app">
-        <section class="hero">
-            <h1>🍼 JS Botãozinho</h1>
-            <p>Aprenda JavaScript clicando em botõezinhos fofos e vendo o código nascer.</p>
-        </section>
+  <main class="app">
+    <header class="hero">
+      <span class="badge">🍼 Versão 2.0</span>
+      <h1>JS Botãozinho</h1>
+      <p>Escolha o que você quer fazer e veja qual código JavaScript resolve.</p>
+    </header>
 
-        <section class="painel">
-            <button onclick="inserirVariavel()">+ Variável</button>
-            <button onclick="inserirArray()">+ Array</button>
-            <button onclick="inserirObjeto()">+ Objeto</button>
-            <button onclick="inserirFuncao()">+ Função</button>
-            <button onclick="inserirClasse()">+ Classe</button>
-            <button onclick="inserirInstancia()">+ Instância</button>
-            <button onclick="inserirConsole()">+ Console.log</button>
-            <button onclick="limparCodigo()" class="limpar">Limpar</button>
-            <button onclick="inserirMap()">+ map()</button>
-            <button onclick="inserirFilter()">+ filter()</button>
-            <button onclick="inserirFind()">+ find()</button>
-            <button onclick="inserirReduce()">+ reduce()</button>
-            <button onclick="inserirEvery()">+ every()</button>
+    <section class="painel">
+      <h2>🧠 O que você quer fazer?</h2>
 
-        </section>
+      <div class="botoes">
+        <button onclick="gerarExemplo('adicionar')">Adicionar item</button>
+        <button onclick="gerarExemplo('remover')">Remover item</button>
+        <button onclick="gerarExemplo('filtrar')">Filtrar lista</button>
+        <button onclick="gerarExemplo('procurar')">Procurar item</button>
+        <button onclick="gerarExemplo('transformar')">Transformar lista</button>
+        <button onclick="gerarExemplo('somar')">Somar valores</button>
+        <button onclick="gerarExemplo('verificar')">Verificar todos</button>
+        <button onclick="gerarExemplo('callback')">Callback</button>
+        <button onclick="gerarExemplo('closure')">Closure</button>
+        <button onclick="gerarExemplo('factory')">Função fábrica</button>
+        <button onclick="gerarExemplo('promise')">Promise</button>
+        <button onclick="gerarExemplo('async')">Async/Await</button>
+      </div>
+    </section>
 
-        <section class="editor">
-            <h2>✨ Código gerado</h2>
-            <pre id="codigo"></pre>
-        </section>
+    <section class="conteudo">
+      <article class="card">
+        <h2 id="titulo">👋 Clique em um botão</h2>
+        <p id="explicacao">O JS Botãozinho vai explicar o conceito como se você fosse uma criança de 7 anos .</p>
+      </article>
 
-        <section class="explicacao">
-            <h2>🧠 O que aconteceu?</h2>
-            <p id="mensagem">Clique em um botão para começar.</p>
-        </section>
-    </main>
+      <article class="card">
+        <h2>✨ Código</h2>
+        <pre><code id="codigo"></code></pre>
+        <button class="copiar" onclick="copiarCodigo()">Copiar código</button>
+      </article>
 
-    <script src="js/app.js"></script>
+      <article class="card">
+        <h2>📌 Resultado esperado</h2>
+        <pre><code id="resultado"></code></pre>
+      </article>
+    </section>
+
+    <footer>
+      Feito para quem está aprendendo JavaScript com coragem, café e botõezinhos. 😂
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
 </body>
-
 </html>
